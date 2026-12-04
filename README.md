@@ -39,26 +39,12 @@ Reglas importantes:
 
 ## Instalación y ejecución
 
-**Opción 1 — Ejecutable (la más rápida)**
-
-```
-java -jar dist/RESTART.jar
-```
-
-**Opción 2 — Desde Eclipse**
+**Desde Eclipse**
 
 1. Clona o descarga el repositorio.
 2. `File > Import > General > Existing Projects into Workspace` y elige la carpeta del proyecto.
 3. Ejecuta la clase `restart.Main` (clic derecho > Run As > Java Application).
 
-**Opción 3 — Desde la terminal**
-
-```
-javac -d bin $(find src -name "*.java")
-java -cp bin restart.Main
-```
-
-(En Windows usa `dir /s /b src\*.java > fuentes.txt` y `javac -d bin @fuentes.txt`.)
 
 ## Estructura del proyecto
 
