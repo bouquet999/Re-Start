@@ -5,7 +5,7 @@ Videojuego 2D de simulación hecho en **Java con Swing**, como proyecto final de
 
 Eres un estudiante en su último semestre y las materias van mal. Tienes **14 días** (de 12 horas cada uno) para decidir en qué gastas tu tiempo y llegar a **6.0 o más** en todas, sin acabar sin energía ni estresado.
 
-![Pantalla de juego](docs/capturas/juego_clasico.png)
+![Pantalla de juego](RESTART/docs/capturas/juego_clasico.png)
 
 ## Cómo se juega
 
